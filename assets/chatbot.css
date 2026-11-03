@@ -2,19 +2,24 @@
 .kk-root{--kk-gold:#c9a84c;--kk-gold-lt:#d9bc7a;--kk-bg:#0c0b0a;--kk-panel:#141210;--kk-line:rgba(201,168,76,.22);--kk-cream:#f2ece0;--kk-muted:rgba(242,236,224,.62);font-family:'Montserrat',system-ui,sans-serif;font-weight:400}
 .kk-root *{box-sizing:border-box;margin:0;padding:0}
 .kk-fab{
-  position:fixed;right:20px;bottom:20px;z-index:250;width:62px;height:62px;border-radius:50%;
-  border:1px solid var(--kk-gold);background:var(--kk-bg);cursor:pointer;
-  display:flex;align-items:center;justify-content:center;color:var(--kk-gold);
-  box-shadow:0 8px 28px rgba(0,0,0,.55),0 0 0 4px rgba(201,168,76,.12);
-  transition:transform .25s,bottom .3s;
+  position:fixed;right:20px;bottom:20px;z-index:250;width:64px;height:64px;border-radius:50%;
+  border:none;padding:0;cursor:pointer;color:#14110c;
+  background:linear-gradient(145deg,#e3c778 0%,#c9a84c 55%,#a8872f 100%);
+  box-shadow:0 10px 28px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.18) inset;
+  transition:transform .25s,bottom .3s,box-shadow .25s;
 }
-.kk-fab:hover{transform:scale(1.06)}
-.kk-fab svg{width:28px;height:28px;transition:transform .3s,opacity .2s;position:absolute}
-.kk-fab .kk-x{opacity:0;transform:rotate(-90deg) scale(.6)}
-.kk-open .kk-fab .kk-x{opacity:1;transform:none}
-.kk-open .kk-fab .kk-chat{opacity:0;transform:rotate(90deg) scale(.6)}
-.kk-badge{position:absolute;top:2px;right:2px;width:14px;height:14px;border-radius:50%;background:var(--kk-gold);border:2px solid var(--kk-bg)}
+.kk-fab::before{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid var(--kk-gold);opacity:0;animation:kk-pulse 2.8s ease-out infinite}
+.kk-open .kk-fab::before{animation:none}
+.kk-fab:hover{transform:translateY(-2px) scale(1.05);box-shadow:0 14px 34px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.25) inset}
+.kk-fab:active{transform:scale(.96)}
+.kk-ico{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transition:transform .3s,opacity .2s}
+.kk-ico svg{width:28px;height:28px;display:block}
+.kk-ico.kk-x{opacity:0;transform:rotate(-90deg) scale(.6)}
+.kk-open .kk-ico.kk-x{opacity:1;transform:none}
+.kk-open .kk-ico.kk-chat{opacity:0;transform:rotate(90deg) scale(.6)}
+.kk-badge{position:absolute;top:1px;right:1px;width:15px;height:15px;border-radius:50%;background:#4cc27a;border:3px solid var(--kk-bg)}
 .kk-open .kk-badge,.kk-badge[hidden]{display:none}
+@keyframes kk-pulse{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.5);opacity:0}}
 .kk-hint{
   position:fixed;right:92px;bottom:34px;z-index:249;background:var(--kk-cream);color:#1a1815;font-size:13px;font-weight:500;
   padding:10px 14px;border-radius:14px 14px 4px 14px;box-shadow:0 6px 20px rgba(0,0,0,.4);
@@ -103,4 +108,4 @@ body.has-bar .kk-win{bottom:152px;height:min(640px,calc(100dvh - 176px))}
   .kk-open .kk-fab{display:none}
   .kk-hint{right:84px}
 }
-@media(prefers-reduced-motion:reduce){.kk-m,.kk-chip,.kk-typing{animation:none}.kk-typing i{animation-duration:2.4s}.kk-msgs{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.kk-fab::before{animation:none}.kk-m,.kk-chip,.kk-typing{animation:none}.kk-typing i{animation-duration:2.4s}.kk-msgs{scroll-behavior:auto}}
