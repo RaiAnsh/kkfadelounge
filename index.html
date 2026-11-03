@@ -148,49 +148,69 @@
       "@type": "Review",
       "author": {
         "@type": "Person",
-        "name": "Ahmed Farazi"
+        "name": "Mónica Tavares"
       },
       "reviewRating": {
         "@type": "Rating",
         "ratingValue": "5"
       },
-      "reviewBody": "Kenny did an excellent job with my haircut and beard lineup. Clean, sharp work and very professional. Fair pricing and great service overall. Highly recommend!"
+      "reviewBody": "My husband went and got his haircut there and I really loved it and so did he! Very friendly and amazing atmosphere. Highly recommend!"
     },
     {
       "@type": "Review",
       "author": {
         "@type": "Person",
-        "name": "Robbie Altshuler"
+        "name": "Steven Tsang"
       },
       "reviewRating": {
         "@type": "Rating",
         "ratingValue": "5"
       },
-      "reviewBody": "Private barber studio. One on one appointment. No rush, no distractions. This is my guy. If you really love something or someone you must let them shine."
+      "reviewBody": "Just moved back, been to a few barbers but Kenny blew it out the park, not many people do a proper skin fade but he did."
     },
     {
       "@type": "Review",
       "author": {
         "@type": "Person",
-        "name": "Kay"
+        "name": "Saani Maula"
       },
       "reviewRating": {
         "@type": "Rating",
         "ratingValue": "5"
       },
-      "reviewBody": "Kenny always does a fantastic job and his fades are 10/10. It’s a private studio so be sure to make an appointment. Highly recommended."
+      "reviewBody": "Had a great first time. Professional barbers took care of every little thing I asked for. Amazing price for fade and beard line up. Clean shop, what more can you ask for?"
     },
     {
       "@type": "Review",
       "author": {
         "@type": "Person",
-        "name": "Delmer Snagg"
+        "name": "Michael Praduman"
       },
       "reviewRating": {
         "@type": "Rating",
         "ratingValue": "5"
       },
-      "reviewBody": "My son and I have been coming to K&K Fade Lounge for 6+ years. Kenny is one of the GTA’s best kept secrets. Laser-like precision on every cut."
+      "reviewBody": "Kenny provided an incredible service and was perfectly on time for my appointment. He showed amazing attention to detail throughout the entire cut, never rushing the process and making sure everything was flawless."
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "16:00"
     }
   ]
 }
@@ -201,6 +221,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/styles.css"/>
+  <link rel="stylesheet" href="assets/chatbot.css"/>
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -321,28 +342,52 @@
   </div>
   <div class="review-scroll stagger" id="reviewTrack" role="region" aria-label="Client reviews" tabindex="0">
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#EA4335" aria-hidden="true">A</div><div class="review-name">Adeel Saddique</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#EA4335" aria-hidden="true">M</div><div class="review-name">Mónica Tavares</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Great haircut.&rdquo;</p>
+        <p class="review-text">&ldquo;My husband went and got his haircut there and I really loved it and so did he! Very friendly and amazing atmosphere. Highly recommend!&rdquo;</p>
       </article>
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#34A853" aria-hidden="true">A</div><div class="review-name">Abhishek Patel</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#34A853" aria-hidden="true">S</div><div class="review-name">Steven Tsang</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Best place for the best fades and friendly personality.&rdquo;</p>
+        <p class="review-text">&ldquo;Just moved back, been to a few barbers but Kenny blew it out the park, not many people do a proper skin fade but he did.&rdquo;</p>
       </article>
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#4285F4" aria-hidden="true">D</div><div class="review-name">Darren Fernando</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#4285F4" aria-hidden="true">S</div><div class="review-name">Saani Maula</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Absolute professional expertise! Shout out Kenny for taking care of me. Bless.&rdquo;</p>
+        <p class="review-text">&ldquo;Had a great first time. Professional barbers took care of every little thing I asked for. Amazing price for fade and beard line up. Clean shop, what more can you ask for?&rdquo;</p>
       </article>
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#34A853" aria-hidden="true">M</div><div class="review-name">monty alawadi</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#FBBC05;color:#0c0b0a" aria-hidden="true">M</div><div class="review-name">Michael Praduman</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Great guy, great convo and great cut!&rdquo;</p>
+        <p class="review-text">&ldquo;Kenny provided an incredible service and was perfectly on time for my appointment. He showed amazing attention to detail throughout the entire cut, never rushing the process and making sure everything was flawless.&rdquo;</p>
+      </article>
+      <article class="review-card">
+        <div class="review-header"><div class="review-avatar" style="background:#7c4dff" aria-hidden="true">A</div><div class="review-name">Alex Morton</div></div>
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="review-qq" aria-hidden="true">&ldquo;</div>
+        <p class="review-text">&ldquo;Just had my first cut at K&amp;K. Great service, great cut. Highly recommend. Kenny just found himself a new regular!&rdquo;</p>
+      </article>
+      <article class="review-card">
+        <div class="review-header"><div class="review-avatar" style="background:#5f6368" aria-hidden="true">R</div><div class="review-name">Robbie Altshuler</div></div>
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="review-qq" aria-hidden="true">&ldquo;</div>
+        <p class="review-text">&ldquo;Private barber studio. One on one appointment. No rush, no distractions. This is my guy.&rdquo;</p>
+      </article>
+      <article class="review-card">
+        <div class="review-header"><div class="review-avatar" style="background:#EA4335" aria-hidden="true">M</div><div class="review-name">Maroof Manjoo</div></div>
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="review-qq" aria-hidden="true">&ldquo;</div>
+        <p class="review-text">&ldquo;Had a wonderful experience at K&amp;K fade lounge. Super professional. Would definitely visit again and recommend.&rdquo;</p>
+      </article>
+      <article class="review-card">
+        <div class="review-header"><div class="review-avatar" style="background:#34A853" aria-hidden="true">V</div><div class="review-name">vlayed</div></div>
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="review-qq" aria-hidden="true">&ldquo;</div>
+        <p class="review-text">&ldquo;I came here for the first time after seeing the amazing reviews. I got the best haircut I&rsquo;ve ever gotten. 10/10&rdquo;</p>
       </article>
       <article class="review-card">
         <div class="review-header"><div class="review-avatar" style="background:#4285F4" aria-hidden="true">A</div><div class="review-name">Ahmed Farazi</div></div>
@@ -351,34 +396,22 @@
         <p class="review-text">&ldquo;Kenny did an excellent job with my haircut and beard lineup. Clean, sharp work and very professional. Fair pricing and great service overall. Highly recommend!&rdquo;</p>
       </article>
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#5f6368" aria-hidden="true">R</div><div class="review-name">Robbie Altshuler</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#FBBC05;color:#0c0b0a" aria-hidden="true">S</div><div class="review-name">SPL-REX 000</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Private barber studio. One on one appointment. No rush, no distractions. This is my guy. If you really love something or someone you must let them shine.&rdquo;</p>
+        <p class="review-text">&ldquo;Very good environment, Kenny did a great job with my haircut. Friendly, and good interaction, highly recommend 5/5.&rdquo;</p>
       </article>
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#34A853" aria-hidden="true">K</div><div class="review-name">Kay</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#7c4dff" aria-hidden="true">K</div><div class="review-name">Kay</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
         <p class="review-text">&ldquo;Kenny always does a fantastic job and his fades are 10/10. It&rsquo;s a private studio so be sure to make an appointment. Highly recommended.&rdquo;</p>
       </article>
       <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#EA4335" aria-hidden="true">D</div><div class="review-name">Delmer Snagg</div></div>
+        <div class="review-header"><div class="review-avatar" style="background:#5f6368" aria-hidden="true">A</div><div class="review-name">Abhishek Patel</div></div>
         <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;My son and I have been coming to K&amp;K Fade Lounge for 6+ years. Kenny is one of the GTA&rsquo;s best kept secrets. Laser-like precision on every cut.&rdquo;</p>
-      </article>
-      <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#FBBC05" aria-hidden="true">V</div><div class="review-name">Vijay Kkumar</div></div>
-        <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Had a wonderful experience. Professional, patient, and very skilled. I absolutely loved the final look!&rdquo;</p>
-      </article>
-      <article class="review-card">
-        <div class="review-header"><div class="review-avatar" style="background:#7c4dff" aria-hidden="true">J</div><div class="review-name">Joeffrey Torres</div></div>
-        <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <div class="review-qq" aria-hidden="true">&ldquo;</div>
-        <p class="review-text">&ldquo;Kenny was different. He did a great job and I really love how my hair turned out. Definitely coming back.&rdquo;</p>
+        <p class="review-text">&ldquo;Best place for the best fades and friendly personality.&rdquo;</p>
       </article>
   </div>
 </section>
@@ -398,6 +431,20 @@
   <div class="btn-row">
     <a href="https://booksy.com/en-ca/25190_k-k-fade-lounge_barbershop_933661_scarborough" target="_blank" rel="noopener" class="btn-gold">Book Online <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     <a href="tel:+14162009656" class="btn-ghost">Call (416) 200-9656</a>
+  </div>
+  <p class="cta-chat">Questions first? <button type="button" class="link-btn" onclick="window.dispatchEvent(new Event('kk-open-chat'))">Chat with our assistant</button></p>
+  <div class="hours" aria-label="Opening hours">
+    <h3>Opening hours</h3>
+    <dl>
+      <div><dt>Monday</dt><dd>10 am &ndash; 8 pm</dd></div>
+      <div><dt>Tuesday</dt><dd>10 am &ndash; 8 pm</dd></div>
+      <div><dt>Wednesday</dt><dd>10 am &ndash; 8 pm</dd></div>
+      <div><dt>Thursday</dt><dd>10 am &ndash; 8 pm</dd></div>
+      <div><dt>Friday</dt><dd>10 am &ndash; 8 pm</dd></div>
+      <div><dt>Saturday</dt><dd>8 am &ndash; 4 pm</dd></div>
+      <div><dt>Sunday</dt><dd>Closed</dd></div>
+    </dl>
+    <p>By appointment only.</p>
   </div>
   <div class="cta-links"><a href="https://www.instagram.com/kkfadelounge/" target="_blank" rel="noopener">Instagram</a><a href="https://booksy.com/en-ca/25190_k-k-fade-lounge_barbershop_933661_scarborough" target="_blank" rel="noopener">Booksy</a></div>
 </section>
@@ -440,5 +487,7 @@
 </div>
 
 <script src="assets/main.js" defer></script>
+<script src="assets/bot-engine.js" defer></script>
+<script src="assets/chatbot.js" defer data-src="/data/salon.json"></script>
 </body>
 </html>

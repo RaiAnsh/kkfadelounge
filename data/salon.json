@@ -1,0 +1,187 @@
+{
+  "name": "K&K Fade Lounge",
+  "websiteUrl": "https://www.kkfadelounge.com",
+  "phone": "(416) 200-9656",
+  "email": "",
+  "address": "36 Brantwood Dr, Scarborough, ON M1H 2G6",
+  "locationNote": "We're a private barber studio in Scarborough, GTA (Ontario).",
+  "bookingUrl": "https://booksy.com/en-ca/25190_k-k-fade-lounge_barbershop_933661_scarborough",
+  "instagramUrl": "https://www.instagram.com/kkfadelounge/",
+  "chatEnabled": true,
+  "welcomeMessage": "Hey! 👋 Welcome to K&K Fade Lounge. I'm the studio's virtual assistant. Ask me about services, prices or booking.",
+  "hours": {
+    "mon": {
+      "open": "10:00",
+      "close": "20:00",
+      "closed": false
+    },
+    "tue": {
+      "open": "10:00",
+      "close": "20:00",
+      "closed": false
+    },
+    "wed": {
+      "open": "10:00",
+      "close": "20:00",
+      "closed": false
+    },
+    "thu": {
+      "open": "10:00",
+      "close": "20:00",
+      "closed": false
+    },
+    "fri": {
+      "open": "10:00",
+      "close": "20:00",
+      "closed": false
+    },
+    "sat": {
+      "open": "08:00",
+      "close": "16:00",
+      "closed": false
+    },
+    "sun": {
+      "open": "",
+      "close": "",
+      "closed": true
+    }
+  },
+  "timezone": "America/Toronto",
+  "hoursNote": "Appointments only.",
+  "policies": {
+    "walkIns": "K&K Fade Lounge is appointments only. It's a private one-on-one studio, so please book ahead.",
+    "cancellation": "",
+    "lateArrival": "",
+    "payment": "",
+    "parking": "There is parking on site.",
+    "kids": "Yes, kids' haircuts are welcome.",
+    "discounts": ""
+  },
+  "promotions": "",
+  "services": [
+    {
+      "name": "Fade",
+      "price": "$35",
+      "duration": "30 min"
+    },
+    {
+      "name": "Skin Fade & Beard Lineup",
+      "price": "$40",
+      "duration": "30 min"
+    },
+    {
+      "name": "Classic Cut",
+      "price": "$30",
+      "duration": "30 min"
+    },
+    {
+      "name": "Wash, Cut & Beard Lineup",
+      "price": "$50",
+      "duration": "30 min"
+    },
+    {
+      "name": "Beard Lineup",
+      "price": "$25",
+      "duration": "30 min"
+    },
+    {
+      "name": "Head Shave",
+      "price": "$30",
+      "duration": "30 min"
+    },
+    {
+      "name": "Beard Shave",
+      "price": "$25",
+      "duration": "40 min"
+    },
+    {
+      "name": "Straight Razor Shave",
+      "price": "$25",
+      "duration": "30 min"
+    }
+  ],
+  "barbers": [
+    {
+      "name": "Kenny",
+      "specialty": "20+ years behind the chair. Clients mention him by name in their reviews."
+    }
+  ],
+  "gallery": [
+    "Skin Fade",
+    "Taper Fade",
+    "Curl Fade",
+    "Low Fade",
+    "High Fade",
+    "Mid Fade",
+    "Faded Mohawk",
+    "Mid Drop Fade"
+  ],
+  "faqs": [
+    {
+      "q": "Do you work with all hair types?",
+      "keywords": "hair type texture curly straight coily thick thin",
+      "a": "Yes. Every texture and every style is covered, no exceptions."
+    },
+    {
+      "q": "Is the studio private?",
+      "keywords": "private studio one on one crowd busy quiet",
+      "a": "Yes, it's a private studio with one-on-one appointments. No crowds, no noise, no rush."
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "services",
+      "label": "💈 What services do you offer?",
+      "message": "What services do you offer?",
+      "enabled": true
+    },
+    {
+      "id": "prices",
+      "label": "💰 What are your prices?",
+      "message": "What are your prices?",
+      "enabled": true
+    },
+    {
+      "id": "book",
+      "label": "📅 Book an appointment",
+      "message": "I want to book an appointment",
+      "enabled": true
+    },
+    {
+      "id": "hours",
+      "label": "🕒 Opening hours",
+      "message": "What are your opening hours?",
+      "enabled": true
+    },
+    {
+      "id": "location",
+      "label": "📍 Where are you located?",
+      "message": "Where are you located?",
+      "enabled": true
+    },
+    {
+      "id": "skinfade",
+      "label": "✂️ Do you offer skin fades?",
+      "message": "Do you offer skin fades?",
+      "enabled": true
+    },
+    {
+      "id": "walkins",
+      "label": "🚶 Do you accept walk-ins?",
+      "message": "Do you accept walk-ins?",
+      "enabled": true
+    },
+    {
+      "id": "contact",
+      "label": "📞 Contact the salon",
+      "message": "How can I contact the salon?",
+      "enabled": true
+    },
+    {
+      "id": "barbers",
+      "label": "👨‍🦱 Meet the barbers",
+      "message": "Who are the barbers?",
+      "enabled": true
+    }
+  ]
+}

@@ -74,7 +74,9 @@
   var hero = document.getElementById('hero');
   if (bar && hero && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (entries) {
-      bar.classList.toggle('show', !entries[0].isIntersecting);
+      var on = !entries[0].isIntersecting;
+      bar.classList.toggle('show', on);
+      document.body.classList.toggle('has-bar', on);
     }).observe(hero);
   }
 
