@@ -64,6 +64,15 @@ t('faq custom', 'do you cut curly hair?', has('every texture'));
 t('booking online', 'can I book online?', (x, r) => x.includes('Booksy') && r.buttons.some(b => b.href === data.bookingUrl));
 t('no fake confirmation', ['I want to book an appointment', 'Fade', 'Saturday afternoon'], (x, r) => /can't see the calendar/i.test(x) && !/(is booked|you're booked|confirmed!)/i.test(x));
 
+t('training overview', 'Do you teach barbering?', has('K&K Fades Barber Academy', '$1,500'));
+t('training prices', 'how much is the barber course', has('$2,500', '$600', '$1,250'));
+t('training certificate', 'do I get a certificate from the training', has('not a government'));
+t('training enrol', 'how do I enroll in the academy', has('15-minute'));
+t('training follow-up', ['I want to learn how to cut hair', 'when is it?'], has('Tuesday, Thursday and Saturday'));
+t('classic cut is not a class', 'how much is a classic cut', has('Classic Cut', '$30'));
+t('of course is not a course', 'of course, what are your prices', has('$35'));
+t('student discount is not training', 'Do you have student discounts?', has('promotions'));
+
 // flow details + context
 {
   const ctx = {};

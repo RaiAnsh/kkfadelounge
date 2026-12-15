@@ -26,6 +26,7 @@ Edit `data/salon.json`, commit and push (Vercel redeploys in under a minute):
 | `promotions` | Promotions / packages text |
 | `services[]` | `name`, `price`, `duration`: add or remove freely; prices, durations and the booking flow update |
 | `barbers[]`, `gallery[]` | Barber answers and fade styles shown in the gallery |
+| `training` | Barber Academy answers (keep in sync with `training.html`) |
 | `faqs[]` | Extra Q&A: `q`, `a`, and `keywords` (space-separated words that should trigger it) |
 | `welcomeMessage`, `suggestions[]` | Opening message and quick-reply buttons (`enabled: false` hides one) |
 | `chatEnabled` | `false` hides the widget |

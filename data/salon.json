@@ -172,6 +172,12 @@
       "enabled": true
     },
     {
+      "id": "training",
+      "label": "🎓 Barber training",
+      "message": "Tell me about barber training",
+      "enabled": true
+    },
+    {
       "id": "contact",
       "label": "📞 Contact the salon",
       "message": "How can I contact the salon?",
@@ -183,5 +189,33 @@
       "message": "Who are the barbers?",
       "enabled": true
     }
-  ]
+  ],
+  "training": {
+    "name": "K&K Fades Barber Academy",
+    "url": "/training",
+    "start": "Launching 2027.",
+    "intro": "Private, one-on-one barber training with 26 years of barbering experience.",
+    "programs": [
+      {
+        "name": "Beginner Barber Program",
+        "price": "$1,500",
+        "length": "6 weeks, 12 lessons of 2 hours"
+      },
+      {
+        "name": "Complete Barber Program",
+        "price": "$2,500",
+        "length": "8 weeks, 16 lessons of 2 hours"
+      },
+      {
+        "name": "Advanced Skills Training",
+        "price": "$600",
+        "length": "4 lessons of 2 hours"
+      }
+    ],
+    "offer": "The first three students get the Beginner Program for $1,250 CAD in exchange for honest feedback and permission to share a testimonial.",
+    "topics": "Clippers and trimmers, fades and tapers, scissor work, beard shaping and lineups, hygiene, and in the Complete Program advanced blending, textured hair and business basics.",
+    "schedule": "Training times are Tuesday, Thursday and Saturday, 10 am to 12 pm, with limited availability.",
+    "enroll": "Start with a free 15-minute consultation: call the studio or message us on Instagram. Then you register, sign a training agreement and pay a deposit.",
+    "certificate": "You get a certificate of completion for private training. It is not a government-recognized barber qualification or a licence to practise."
+  }
 }

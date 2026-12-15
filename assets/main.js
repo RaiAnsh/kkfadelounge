@@ -29,7 +29,7 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && overlay.classList.contains('open')) setMenu(false);
   });
-  window.matchMedia('(min-width:900px)').addEventListener('change', function (e) {
+  window.matchMedia('(min-width:1100px)').addEventListener('change', function (e) {
     if (e.matches && overlay.classList.contains('open')) setMenu(false);
   });
 

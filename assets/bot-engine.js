@@ -53,9 +53,10 @@
     barbers: ['barber', 'who work', 'staff', 'kenny', 'team', 'who cut', 'stylist', 'owner', 'specialize', 'specialist', 'specialise', 'who do', 'request barber', 'choose barber', 'pick barber', 'experienced', 'experience', 'years'],
     contact: ['contact', 'phone', 'call', 'number', 'email', 'reach you', 'text you', 'whatsapp', 'get in touch', 'contact info', 'speak', 'talk', 'someone'],
     question: ['have question', 'ask question', 'quick question', 'got question', 'a question', 'question for you', 'can i ask'],
+    training: ['training', 'academy', 'course', 'class', 'lesson', 'learn cut', 'learn barber', 'learn how', 'learn barbering', 'teach', 'teaching', 'become barber', 'apprentice', 'apprenticeship', 'tuition', 'enroll', 'enrol', 'certificate', 'certification', 'barber school', 'beginner program', 'complete program', 'advanced program'],
     kids: ['kid', 'child', 'children', 'toddler', 'boy', 'baby', 'my son', 'little', 'youth', 'junior']
   };
-  var PRIO = ['injection', 'human', 'complaint', 'whoareyou', 'howareyou', 'thanks', 'bye', 'portfolio', 'walkins', 'cancel', 'parking', 'payment', 'discounts', 'duration', 'kids', 'question', 'booking', 'prices', 'hours', 'location', 'barbers', 'services', 'contact', 'greeting'];
+  var PRIO = ['injection', 'human', 'complaint', 'training', 'whoareyou', 'howareyou', 'thanks', 'bye', 'portfolio', 'walkins', 'cancel', 'parking', 'payment', 'discounts', 'duration', 'kids', 'question', 'booking', 'prices', 'hours', 'location', 'barbers', 'services', 'contact', 'greeting'];
   var INFO = { prices: 1, hours: 1, location: 1, services: 1, barbers: 1, contact: 1, booking: 1, walkins: 1, payment: 1, parking: 1 };
   var INTENTS = {};
   Object.keys(RAW).forEach(function (id) { INTENTS[id] = RAW[id].map(function (p) { return toks(p); }); });
@@ -235,6 +236,19 @@
     };
     H.cancel = function () { return D.policies.cancellation || D.policies.lateArrival ? R(compact([D.policies.cancellation, D.policies.lateArrival]).join(' '), [btnCall()]) : handoff("I don't have the cancellation, rescheduling or late-arrival policy on hand."); };
     H.payment = function () { return D.policies.payment ? R(D.policies.payment) : handoff("I don't have the accepted payment methods."); };
+    H.training = function (c, now, tokens, svcs, text) {
+      var T = D.training;
+      if (!T) return handoff("I don't have any training details.");
+      var q = norm(text), body;
+      var page = { label: '🎓 Training page', href: T.url };
+      if (/certif|licen|qualif|government|recogni/.test(q)) body = T.certificate;
+      else if (/enrol|sign up|register|apply|join|start|consult|deposit/.test(q)) body = T.enroll;
+      else if (/when|schedule|time|day|hour/.test(q)) body = T.schedule;
+      else if (/learn what|what.*learn|curriculum|cover|teach me what|what.*teach/.test(q)) body = T.topics;
+      else if (/how much|price|cost|fee|tuition|how long|week|duration/.test(q)) body = T.programs.map(function (p) { return '• ' + p.name + ' – ' + p.price + ' CAD (' + p.length + ')'; }).join('\n') + '\n' + T.offer;
+      else body = 'Yes! ' + T.name + ': ' + T.intro + ' ' + T.start + '\n' + T.programs.map(function (p) { return '• ' + p.name + ' – ' + p.price; }).join('\n');
+      return R(body, [page, btnCall(), btnIg()], [chip('💵 Course prices', 'How much is the course?'), chip('🗓 Training times', 'When is training?'), chip('✍️ How to enroll', 'How do I enroll in training?')]);
+    };
     H.kids = function () { return D.policies.kids ? R(D.policies.kids + ' Want help booking?', [btnBook(), btnCall()], [chip('📅 Book an appointment', 'I want to book an appointment')]) : handoff("I don't see kids' haircuts listed on our menu."); };
     H.discounts = function () {
       var combos = D.services.filter(function (s) { return /&|,/.test(s.name); });
@@ -362,6 +376,13 @@
       var top = ranked[0];
       // security / human requests always win
       if (top && (top.id === 'injection' || top.id === 'human' || top.id === 'complaint')) { res = H[top.id](c, now, tokens, svcs, text); c.last = top.id; return finish(res, c); }
+
+      var about = norm(text);
+      var wantsTraining = ranked.some(function (r) { return r.id === 'training'; }) && !/\bof course\b/.test(about);
+      var followUp = c.last === 'training' && !svcs.length && /how much|price|cost|how long|when|schedule|enrol|sign up|register|certif|what.*(learn|cover)|join|apply/.test(about) && !/open|close|book|appointment|haircut/.test(about);
+      if (wantsTraining || followUp) { c.last = 'training'; return finish(H.training(c, now, tokens, svcs, text), c); }
+      ranked = ranked.filter(function (r) { return r.id !== 'training'; });
+      top = ranked[0];
 
       // owner FAQs beat generic intents when they match well
       var faq = faqMatch(tokens);
