@@ -3,7 +3,7 @@
   --gold:#c9a84c; --gold-lt:#d9bc7a; --gold-dim:rgba(201,168,76,0.15);
   --cream:#f2ece0; --muted:rgba(242,236,224,0.66);
   --border:rgba(201,168,76,0.2); --card:#141210;
-  --nav-h:76px;
+  --nav-h:114px;--tick-h:38px;
   --pad:24px;
   --ease:cubic-bezier(.77,0,.175,1);
 }
@@ -20,7 +20,7 @@ a{color:inherit}
 
 /* ─── NAV ─── */
 body>nav{
-  position:fixed;top:0;left:0;right:0;z-index:200;
+  position:fixed;top:var(--tick-h);left:0;right:0;z-index:200;
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   padding:16px var(--pad);
   background:rgba(12,11,10,0.94);
@@ -63,7 +63,7 @@ body>nav{
   position:fixed;inset:0;z-index:190;
   background:rgba(10,9,8,0.98);
   display:flex;flex-direction:column;justify-content:center;
-  padding:80px 40px 60px;
+  padding:120px 40px 60px;
   opacity:0;visibility:hidden;
   transition:opacity .5s var(--ease),visibility 0s .5s;
 }
@@ -499,3 +499,13 @@ footer .footer-logo{height:42px;width:auto;display:block}
   .cur-photo figcaption{font-size:12px;color:var(--muted);margin-top:10px}
 }
 @media(max-width:600px){.training .module{padding-left:0}.training .week-n{font-size:34px;width:44px}.training .week-t{font-size:22px}}
+
+/* top ticker */
+.ticker{position:fixed;top:0;left:0;right:0;height:var(--tick-h);z-index:210;display:flex;align-items:center;overflow:hidden;background:var(--gold);color:#0c0b0a;text-decoration:none}
+.ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker-track>div{display:flex;align-items:center;flex-shrink:0}
+.ticker span{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.ticker i{font-style:normal;font-size:8px;margin:0 22px}
+.ticker:hover .ticker-track,.ticker:focus-visible .ticker-track{animation-play-state:paused}
+@keyframes tick{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
